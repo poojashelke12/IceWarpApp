@@ -1,0 +1,16 @@
+CREATE TABLE user (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    username TEXT NOT NULL,
+    token TEXT NOT NULL,
+    host TEXT NOT NULL
+);
+
+insertUser:
+INSERT INTO user(username, token, host)
+VALUES (?, ?, ?);
+
+deleteAll:
+DELETE FROM user;
+
+selectAll:
+SELECT * FROM user;

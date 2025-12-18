@@ -1,0 +1,15 @@
+CREATE TABLE channel (
+    id TEXT NOT NULL PRIMARY KEY,
+    name TEXT NOT NULL,
+    groupFolderName TEXT
+);
+
+insertChannel:
+INSERT OR REPLACE INTO channel(id, name, groupFolderName)
+VALUES (?, ?, ?);
+
+deleteAll:
+DELETE FROM channel;
+
+selectAll:
+SELECT * FROM channel;
